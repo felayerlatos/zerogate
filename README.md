@@ -7,7 +7,7 @@ Human-AI Co-evolution，一个人和ai协商运行的角色卡维护模板
 
 A reproducible record of our endgame research on variable-size boards. Start with the diagrams and proof outline to see how local checks extend to arbitrary board sizes, then replay a small board or rebuild the theorem in Lean. A225551 is the full queen theorem; A225552 is rook H1 only.
 
-**下载 / Download:** [数学工作台公开版 ZIP / Math Workbench ZIP](https://github.com/felayerlatos/zerogate/releases/download/math-workbench-v1.0.0/MathWorkbench-Public.zip) · [SHA-256](https://github.com/felayerlatos/zerogate/releases/download/math-workbench-v1.0.0/MathWorkbench-Public.zip.sha256)
+**下载 / Download:** [数学工作台公开版 ZIP / Math Workbench ZIP](https://github.com/felayerlatos/zerogate/releases/download/math-workbench-v1.1.0/MathWorkbench-Public.zip) · [SHA-256](https://github.com/felayerlatos/zerogate/releases/download/math-workbench-v1.1.0/MathWorkbench-Public.zip.sha256)
 
 解压打开 **index.html**：中英工作台快照、可交互的回合数计算、证明思路简述、A225551 Lean 复核包和 LineBook 小盘求解器。只想读证明，也可直接看 [A225551 源码与证明导读](https://github.com/felayerlatos/kqk-a225551/blob/main/README.md)。
 
@@ -16,6 +16,10 @@ Extract and open **index.html** for the bilingual snapshots, interactive calcula
 纪念王后残局 **A225551** 通式完成。下面是工作台的英文展示视图，保留棋盘、公式、公开的运行数字和核验记录。王车 **A225552** 的 H1 单独列出，不把它当成整题完成。
 
 A snapshot to mark the completed queen endgame proof. The rook H1 is shown separately, without claiming the full rook conjecture.
+
+[![A225551 王后残局图解读本首页](./showcase/workbench/A225551-reader-zh.png)](./showcase/workbench/A225551-reader.en.md)
+
+[直接阅读英文图解 / Read the illustrated English edition](./showcase/workbench/A225551-reader.en.md) · 中英读本都在新版 ZIP 里。 / Both editions are included in the ZIP.
 
 **English**
 
