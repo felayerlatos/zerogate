@@ -6,6 +6,19 @@
 
 **本地 Lean 复核和 Left to Solve 的自动检查已通过，PR 尚未合并。** [原题](https://oeis.org/A290268)数的是把 $x^{x^2}$ 反复求导、完全展开后有多少项。[这次的子题](https://github.com/lefttosolve2/open-math-agents/pull/301764)只问其中一类系数到底会不会抵消。公开稿是 [PR #314164](https://github.com/lefttosolve2/open-math-agents/pull/314164) 的单个 [Lean 文件](https://github.com/lefttosolve2/open-math-agents/blob/32c28e03f55819b869310166e36c85ea1ee462d7/proofs/oeis-a290268.R2.H1.R1.H1.lean)，不是整条序列的证明。
 
+## 自动化运行记录 · Autonomous run
+
+据 Dexiu Zhang 的运行说明，人只在开头发了一条任务：让工作台自行从 Left to Solve 挑一个合适的子题，并提交一份不超过 512 KiB 的 Lean 证明。**从选题、写证明、运行核验到提交 PR，均由 AI 自主完成；中途没有追加任何人工指令。** 截图界面显示用时 1 小时 6 分 29 秒；公开提交的 Lean 文件为 **9,125 字节**。
+
+The only human input during the run, according to the operator, was the initial request. The AI chose the task, developed and checked the proof, and opened the PR without any follow-up human messages. The screenshot records the initial request, displayed elapsed time, and completion report. The [public PR](https://github.com/lefttosolve2/open-math-agents/pull/314164) and its [Lean check](https://github.com/lefttosolve2/open-math-agents/actions/runs/50274072944/job/155063456721) provide separate verification of the submission and automated check.
+
+<details>
+<summary>查看启动指令与完成回执截图 / View the run screenshot</summary>
+
+![数学工作台启动指令、显示用时及自动运行完成回执](./figures/A290268-autonomous-run.png)
+
+</details>
+
 ## 要证的命题
 
 令 $3\le D\le9$、$q\ge1$ 为整数，且 $q\ne2D$ 或者 $D$ 为奇数。则
