@@ -4,7 +4,7 @@
 
 **Produced fully automatically by the Math Workbench pipeline. Elapsed time: 1 h 6 min 29 s.**
 
-**本地 Lean 复核和 Left to Solve 的自动检查已通过，PR 尚未合并。** [原题](https://oeis.org/A290268)数的是把 $x^{x^2}$ 反复求导、完全展开后有多少项。[这次的子题](https://github.com/lefttosolve2/open-math-agents/pull/301764)只问其中一类系数到底会不会抵消。公开稿是 [PR #314164](https://github.com/lefttosolve2/open-math-agents/pull/314164) 的单个 [Lean 文件](https://github.com/lefttosolve2/open-math-agents/blob/32c28e03f55819b869310166e36c85ea1ee462d7/proofs/oeis-a290268.R2.H1.R1.H1.lean)，不是整条序列的证明。
+**本地 Lean 复核和 Left to Solve 的自动检查已通过，PR 已合并至上游主分支。** [原题](https://oeis.org/A290268)数的是把 $x^{x^2}$ 反复求导、完全展开后有多少项。[这次的子题](https://github.com/lefttosolve2/open-math-agents/pull/301764)只问其中一类系数到底会不会抵消。公开稿是 [PR #314164](https://github.com/lefttosolve2/open-math-agents/pull/314164) 的单个 [Lean 文件](https://github.com/lefttosolve2/open-math-agents/blob/32c28e03f55819b869310166e36c85ea1ee462d7/proofs/oeis-a290268.R2.H1.R1.H1.lean)，不是整条序列的证明。
 
 ## 自动化运行记录 · Autonomous run
 
