@@ -21,7 +21,7 @@ A snapshot to mark the completed queen endgame proof. The rook H1 is shown separ
 
 [直接阅读英文图解 / Read the illustrated English edition](./showcase/workbench/A225551-reader.en.md) · 中英读本都在新版 ZIP 里。 / Both editions are included in the ZIP.
 
-**自动化案例 / Automated case study:** [A290268 子题证明札记 / Proof note](./showcase/workbench/A290268-automated-proof.zh-CN.md) · 数学工作台流水线纯自动化产物，耗时 1 小时 6 分 29 秒 / Fully automated, 1 h 6 min 29 s · [Left to Solve PR #314164](https://github.com/lefttosolve2/open-math-agents/pull/314164)（自动检查通过，尚未合并 / checks passed, not yet merged）。
+**自动化案例 / Automated case study:** [A290268 子题证明札记 / Proof note](./showcase/workbench/A290268-automated-proof.zh-CN.md) · 数学工作台流水线纯自动化产物，耗时 1 小时 6 分 29 秒 / Fully automated, 1 h 6 min 29 s · [Left to Solve PR #314164](https://github.com/lefttosolve2/open-math-agents/pull/314164)（已合并至上游主分支 / merged into upstream main）。
 
 **第二批 / Batch 2:** [三道子题证明札记 / Three subproblem proofs](./showcase/workbench/left-to-solve-round-2.zh-CN.md) · 整轮 1 小时 54 分 23 秒 / 1 h 54 min 23 s · [Left to Solve PR #314716](https://github.com/lefttosolve2/open-math-agents/pull/314716)（本机 Lean 通过，待上游批次验收 / locally checked, upstream batch review pending）。
 
